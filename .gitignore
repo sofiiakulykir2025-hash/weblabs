@@ -1,0 +1,9 @@
+node_modules/
+dist/
+dist-ssr/
+.vs/
+.vscode/
+*.log
+.env
+.env.*
+*.local
