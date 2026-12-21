@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>My Printers</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <span class="logo">My Printers</span>
+    <a href="#" class="tab active">My Printers</a>
+
+    <!-- пошук -->
+    <div class="search-box">
+      <input type="text" id="search" placeholder="Type something...">
+      <button id="search-btn" class="btn btn-search">Search</button>
+      <button id="clear-btn" class="btn btn-clear">Clear</button>
+    </div>
+  </nav>
+
+  <div class="layout">
+    <!-- ліва панель -->
+    <aside class="sidebar">
+      <h2>Manage printers</h2>
+
+      <div class="sort-row">
+        <span>Sort by the most expensive printers</span>
+        <label class="switch">
+          <input type="checkbox" id="sort-toggle">
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <hr>
+
+      <p class="bold">Count total price:</p>
+      <button id="count-btn" class="btn btn-count">Count</button>
+      <p class="total">Total price: <b id="total">—</b></p>
+    </aside>
+
+    <!-- сюди додаються картки -->
+    <main id="catalog" class="catalog"></main>
+  </div>
+
+  <script src="printer.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
