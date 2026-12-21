@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>My Printers</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <span class="logo">My Printers</span>
+    <a href="#" class="tab active" data-page="view">My Printers</a>
+    <a href="#" class="tab" data-page="create">Create Printer</a>
+
+    <div class="search-box" id="search-box">
+      <input type="text" id="search" placeholder="Type something...">
+      <button id="search-btn" class="btn btn-search">Search</button>
+      <button id="clear-btn" class="btn btn-clear">Clear</button>
+    </div>
+  </nav>
+
+ 
+  <div class="layout" id="view-page">
+    <aside class="sidebar">
+      <h2>Manage printers</h2>
+
+      <div class="sort-row">
+        <span>Sort by the most expensive printers</span>
+        <label class="switch">
+          <input type="checkbox" id="sort-toggle">
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <hr>
+
+      <p class="bold">Count total price:</p>
+      <button id="count-btn" class="btn btn-count">Count</button>
+      <p class="total">Total price: <b id="total">—</b></p>
+    </aside>
+
+    <main id="catalog" class="catalog"></main>
+  </div>
+
+  
+  <section class="create-page" id="create-page" hidden>
+    <h1>Create printer</h1>
+
+    <form id="create-form" novalidate>
+      <label for="c-name">Title</label>
+      <input type="text" id="c-name" data-label="Title"
+             placeholder="Text..." required minlength="2" maxlength="60">
+
+      <label for="c-speed">Print speed (pages per minute)</label>
+      <input type="number" id="c-speed" data-label="Print speed"
+             value="10" required min="1" max="100" step="1">
+
+      <label for="c-price">Price (грн)</label>
+      <input type="number" id="c-price" data-label="Price"
+             value="5000" required min="1" max="1000000" step="1">
+
+      <button type="submit" class="btn btn-submit">Submit</button>
+    </form>
+  </section>
+
+  
+  <section class="create-page" id="edit-page" hidden>
+    <h1>Edit printer</h1>
+
+    <form id="edit-form" novalidate>
+      <label for="e-name">Title</label>
+      <input type="text" id="e-name" data-label="Title"
+             placeholder="Text..." required minlength="2" maxlength="60">
+
+      <label for="e-speed">Print speed (pages per minute)</label>
+      <input type="number" id="e-speed" data-label="Print speed"
+             required min="1" max="100" step="1">
+
+      <label for="e-price">Price (грн)</label>
+      <input type="number" id="e-price" data-label="Price"
+             required min="1" max="1000000" step="1">
+
+      <button type="submit" class="btn btn-submit">Edit</button>
+    </form>
+  </section>
+
+ 
+  <div class="modal" id="modal" hidden>
+    <div class="modal-box" id="modal-box">
+      <h2 id="modal-title"></h2>
+      <ul id="modal-list"></ul>
+      <button type="button" id="modal-close" class="btn btn-submit">OK</button>
+    </div>
+  </div>
+
+  <script src="printer.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
