@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Landing page</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+
+<body>
+
+  <!-- Шапка сайту -->
+  <header class="header">
+    <div class="container header__container">
+      <a href="#" class="header__logo">
+        <img src="images/logo1.png" alt="Trafalgar Logo">
+      </a>
+
+      <!--  перемикач меню -->
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+
+      <!-- гамбургер -->
+      <label for="menu-toggle" class="hamburger" aria-label="Відкрити меню">
+        <span class="hamburger__bar"></span>
+        <span class="hamburger__bar"></span>
+        <span class="hamburger__bar"></span>
+      </label>
+
+      <!-- Навігація -->
+      <nav class="nav">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="#" class="nav__link nav__link--active">Home</a></li>
+          <li class="nav__item"><a href="#" class="nav__link">Find a doctor</a></li>
+          <li class="nav__item"><a href="#" class="nav__link">Apps</a></li>
+          <li class="nav__item"><a href="#" class="nav__link">Testimonials</a></li>
+          <li class="nav__item"><a href="#" class="nav__link">About us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Головна секція Hero -->
+    <section class="hero">
+      <div class="container hero__container">
+        <div class="hero__content">
+          <h1 class="hero__title">Download our<br>mobile apps</h1>
+          <div class="divider"></div>
+          <p class="hero__text">
+            Our dedicated patient engagement app and web portal allow you to access information 
+            instantaneously (no tedious form, long calls, or administrative hassle) and securely.
+          </p>
+          <a href="#" class="button button--outline hero__button">
+            Download <span>↓</span>
+          </a>
+        </div>
+        
+        <div class="hero__image-wrapper">
+          <img src="images/hero.png" alt="Mobile Apps Illustration" class="hero__image">
+          <img src="images/dots2.png" alt="" class="hero__dots">
+        </div>
+      </div>
+    </section>
+
+    <!-- Секція статей  -->
+    <section class="articles">
+      <img src="images/element.png" alt="" class="articles__bg-element">
+      <img src="images/dots.png" alt="" class="articles__dots">
+
+      <div class="container">
+        <div class="section-title">
+          <h2 class="section-title__text">Check out our latest article</h2>
+          <div class="divider divider--center"></div>
+        </div>
+
+        <div class="articles__grid">
+          <article class="card">
+            <div class="card__image-box">
+              <img src="images/article1.png" alt="Disease detection" class="card__image">
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Disease detection, check up in the laboratory</h3>
+              <p class="card__text">In this case, the role of the health laboratory is very important to do a disease detection...</p>
+              <a href="#" class="card__link">Read more <span>→</span></a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__image-box">
+              <img src="images/article2.png" alt="Herbal medicines" class="card__image">
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Herbal medicines that are safe for consumption</h3>
+              <p class="card__text">Herbal medicine is very widely used at this time because of its very good for your health...</p>
+              <a href="#" class="card__link">Read more <span>→</span></a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__image-box">
+              <img src="images/article3.png" alt="Natural care" class="card__image">
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Natural care for healthy facial skin</h3>
+              <p class="card__text">A healthy lifestyle should start from now and also for your skin health. There are some...</p>
+              <a href="#" class="card__link">Read more <span>→</span></a>
+            </div>
+          </article>
+        </div>
+
+        <div class="articles__button-wrapper">
+          <a href="#" class="button button--outline">View all</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Секція відгуків -->
+    <section class="testimonials">
+      <div class="container">
+        <div class="testimonials__card">
+          <h2 class="testimonials__title">What our customer are saying</h2>
+          <div class="divider divider--center divider--white"></div>
+
+          <div class="testimonials__content">
+            <div class="testimonials__author">
+              <img src="images/photo.png" alt="Edward Newgate" class="testimonials__avatar">
+              <div class="testimonials__author-info">
+                <h3 class="testimonials__name">Edward Newgate</h3>
+                <p class="testimonials__role">Founder Circle</p>
+              </div>
+            </div>
+            <blockquote class="testimonials__quote">
+              “Our dedicated patient engagement app and web portal allow you to access information 
+              instantaneously (no tedious form, long calls, or administrative hassle) and securely”
+            </blockquote>
+          </div>
+        </div>
+
+        <div class="slider-controls">
+          <button class="slider-controls__arrow slider-controls__arrow--prev" aria-label="Previous slide">←</button>
+          <div class="slider-controls__dots">
+            <span class="dot dot--active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </div>
+          <button class="slider-controls__arrow slider-controls__arrow--next" aria-label="Next slide">→</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Футер -->
+  <footer class="footer">
+    <img src="images/dots.png" alt="" class="footer__dots">
+    <div class="container footer__container">
+      <div class="footer__col footer__col--main">
+        <a href="#" class="footer__logo">
+          <img src="images/logo2.png" alt="Trafalgar Logo White">
+        </a>
+      </div>
+      <nav class="nav footer__nav">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="#" class="footer__link">Company</a></li>
+          <li class="nav__item"><a href="#" class="footer__link">Region</a></li>
+          <li class="nav__item"><a href="#" class="footer__link">Help</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>
+
+

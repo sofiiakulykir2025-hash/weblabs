@@ -1,0 +1,46 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  max-width: 100%;
+}
+
+body {
+  background: #ffffff;
+  font-family: 'Mulish', "Roboto", "Arial", sans-serif;
+  color: #7d7987;
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: #505f98;
+}
+
+button {
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+button, a, input {
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+a:focus-visible,
+button:focus-visible,
+.hamburger:focus-visible {
+  outline: 2px solid #458ff6;
+  outline-offset: 3px;
+}
