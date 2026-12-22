@@ -64,7 +64,7 @@ app.post("/printers", (req, res) => {
     speed: req.body.speed,
     price: req.body.price,
     description: req.body.description || "Опис відсутній",
-    image: req.body.image || "/images/img1.jpg",
+    image: req.body.image || "/picture1.jpg",
     updatedAt: new Date().toISOString(),
   };
   printers.push(printer);
