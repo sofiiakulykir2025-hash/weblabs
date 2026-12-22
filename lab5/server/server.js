@@ -6,14 +6,14 @@ app.use(cors());
 app.use(express.json());  
 
 let printers = [
-  { id: 1, name: "БФП Epson EcoTank L3250 Wi-Fi", type: "Струменевий БФП", color: "Чорний", speed: 33, price: 8999, description: "Кольоровий струменевий БФП 3-в-1 із системою безперервної подачі чорнил та Wi-Fi.", image: "/picture1.jpg" },
-  { id: 2, name: "БФП Canon PIXMA G3411 з Wi-Fi", type: "Струменевий БФП", color: "Чорний", speed: 18, price: 7499, description: "Компактний струменевий БФП для дому та навчання з бездротовим друком.", image: "/picture2.jpg" },
-  { id: 3, name: "БФП HP Smart Tank 580 Wi-Fi", type: "Струменевий БФП", color: "Чорний", speed: 22, price: 9299, description: "Економічний кольоровий струменевий БФП високого ресурсу з підтримкою Wi-Fi та Bluetooth.", image: "/picture3.jpg" },
-  { id: 4, name: "Лазерний принтер Brother HL-L2300DR", type: "Лазерний", color: "Чорний", speed: 26, price: 7899, description: "Швидкісний монохромний лазерний принтер для офісу з автоматичним двостороннім друком.", image: "/picture4.jpg" },
-  { id: 5, name: "БФП Pantum M6500W з Wi-Fi", type: "БФП", color: "Чорний", speed: 22, price: 6918, description: "Компактний лазерний пристрій 3-в-1 для дому та навчання.", image: "/picture5.jpg" },
-  { id: 6, name: "Принтер Epson LQ-690II (C11CJ82401)", type: "Матричний", color: "Сірий", speed: 6, price: 25705, description: "Промисловий матричний принтер для безперервного друку.", image: "/picture6.jpg" },
-  { id: 7, name: "Принтер HP Color Laser 150nw (4ZB95A)", type: "Лазерний", color: "Білий", speed: 18, price: 15999, description: "Кольоровий лазерний принтер з бездротовим підключенням.", image: "/picture7.jpg" },
-  { id: 8, name: "Лазерний принтер HP M111w з Wi-Fi (7MD68A)", type: "Лазерний", color: "Білий", speed: 21, price: 7999, description: "Найкомпактніший лазерний принтер у своєму класі.", image: "/picture8.jpg" },
+  { id: 1, name: "БФП Canon i-SENSYS MF287dw з Wi-Fi", type: "Лазерний", color: "Білий", speed: 28, price: 23299, description: "Багатофункціональний лазерний пристрій для офісу з Wi-Fi.", image: "images/img1.jpg" },
+  { id: 2, name: "Принтер A4 HP LaserJet Pro 3003dw з Wi-Fi", type: "Лазерний", color: "Білий", speed: 33, price: 14969, description: "Швидкий монохромний принтер формату A4.", image: "images/img2.jpg" },
+  { id: 3, name: "БФП A3 Epson EcoTank L14150 Wi-Fi", type: "Струменевий", color: "Чорний", speed: 38, price: 33069, description: "Струменевий пристрій формату A3 з системою СБПЧ.", image: "images/img3.jpg" },
+  { id: 4, name: "БФП Epson EcoTank M2140 (C11CG27405)", type: "Струменевий", color: "Чорний", speed: 39, price: 15009, description: "Монохромний струменевий БФП з великим ресурсом.", image: "images/img4.jpg" },
+  { id: 5, name: "БФП Pantum M6500W з Wi-Fi", type: "БФП", color: "Чорний", speed: 22, price: 6918, description: "Компактний лазерний пристрій 3-в-1 для дому та навчання.", image: "images/img5.jpg" },
+  { id: 6, name: "Принтер Epson LQ-690II (C11CJ82401)", type: "Матричний", color: "Сірий", speed: 6, price: 25705, description: "Промисловий матричний принтер для безперервного друку.", image: "images/img6.jpg" },
+  { id: 7, name: "Принтер HP Color Laser 150nw (4ZB95A)", type: "Лазерний", color: "Білий", speed: 18, price: 15999, description: "Кольоровий лазерний принтер з бездротовим підключенням.", image: "images/img7.jpg" },
+  { id: 8, name: "Лазерний принтер HP M111w з Wi-Fi (7MD68A)", type: "Лазерний", color: "Білий", speed: 21, price: 7999, description: "Найкомпактніший лазерний принтер у своєму класі.", image: "images/img8.jpg" },
 ].map(p => ({ ...p, updatedAt: new Date().toISOString() }));
 
 
@@ -64,7 +64,7 @@ app.post("/printers", (req, res) => {
     speed: req.body.speed,
     price: req.body.price,
     description: req.body.description || "Опис відсутній",
-    image: req.body.image || "/images/img1.jpg",
+    image: req.body.image || "",
     updatedAt: new Date().toISOString(),
   };
   printers.push(printer);

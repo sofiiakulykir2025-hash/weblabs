@@ -23,6 +23,7 @@ const createForm = document.querySelector("#create-form");
 const editForm   = document.querySelector("#edit-form");
 
 const modal      = document.querySelector("#modal");
+const modalBox   = document.querySelector("#modal-box");
 const modalTitle = document.querySelector("#modal-title");
 const modalList  = document.querySelector("#modal-list");
 const modalClose = document.querySelector("#modal-close");
