@@ -49,7 +49,6 @@
   opacity: 0.9;
 }
 
-
 .slider-controls {
   display: flex;
   align-items: center;
@@ -85,28 +84,3 @@
 }
 
 .dot--active { opacity: 1; }
-
-@media (max-width: 992px) {
-  .testimonials__card { padding: 40px 50px; }
-
-  .testimonials__content {
-    flex-direction: column;
-    gap: 30px;
-    text-align: center;
-  }
-
-  .testimonials__author {
-    flex-direction: column;
-    min-width: auto;
-  }
-}
-
-@media (max-width: 768px) {
-  .testimonials { padding: 70px 0; }
-  .testimonials__title { font-size: 28px; }
-}
-
-@media (max-width: 480px) {
-  .testimonials__card { padding: 30px 20px; }
-  .slider-controls { gap: 40px; }
-}
