@@ -162,6 +162,8 @@ createForm.addEventListener("submit", (e) => {
   printers.push(new Printer(
     newId,
     createForm.querySelector("#c-name").value,
+    createForm.querySelector("#c-description").value,
+    createForm.querySelector("#c-type").value,
     Number(createForm.querySelector("#c-speed").value),
     Number(createForm.querySelector("#c-price").value),
     "" // картинки в нового немає
@@ -180,6 +182,8 @@ function openEditPage(id) {
   if (!printer) return;
 
   editForm.querySelector("#e-name").value  = printer.name;
+  editForm.querySelector("#e-description").value = printer.description;
+  editForm.querySelector("#e-type").value  = printer.type;
   editForm.querySelector("#e-speed").value = printer.speed;
   editForm.querySelector("#e-price").value = printer.price;
   showPage("edit");
